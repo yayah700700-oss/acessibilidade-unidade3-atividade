@@ -21,6 +21,14 @@
       line-height: 1.55;
     }
 
+    header a {
+      color: #1f2a44;
+    }
+
+    header a:focus {
+      color: #fff;
+    }
+
     .wrap {
       max-width: 1040px;
       margin: 0 auto;
@@ -111,7 +119,7 @@
     }
 
     .produtosECategorias,
-    .tabela{
+    .tabela {
       padding: 2.5%;
     }
 
@@ -126,15 +134,17 @@
       margin: 26px 0 10px;
     }
 
-    .cardsGuitarra {
+    #cardsGuitarra {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: row;
       gap: 10px;
     }
 
     .cartao {
       display: flex;
       flex-direction: column;
+      align-items: center;
+      width: 30%;
       border: 1px solid #e0e4ee;
       border-radius: 8px;
       padding: 14px;
@@ -197,6 +207,98 @@
       padding: 12px 14px;
       border-radius: 6px;
       font-size: 14px;
+    }
+
+    @media(prefers-color-scheme: dark) {
+      :root {
+        --background: #0f1522;
+        --wrap: #181e2a;
+        --letra: #fff;
+        --background-aside: #1f2a44;
+        --background-aviso: #a57e00;
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--letra);
+      }
+
+      .wrap,
+      .cab,
+      .trilha {
+        background-color: var(--wrap);
+      }
+
+      .trilha a {
+        color: var(--letra);
+      }
+
+      .conteudoRelacionado {
+        background-color: var(--background-aside);
+      }
+
+      .aviso {
+        background-color: var(--background-aviso);
+      }
+    }
+
+    .imagemFadeIn {
+      display: flex;
+      justify-content: center;
+    }
+
+    .imgGuitarra {
+      width: 200px;
+      height: 200px;
+    }
+
+    .imgGuitarra:hover {
+      width: 210px;
+      height: 210px;
+      transition: 2s;
+    }
+
+    .imgLoja {
+      width: 700px;
+      height: 300px;
+      margin-top: 2%;
+      border-radius: 10px;
+      box-shadow: 0px 10px 10px 5px grey;
+      background-size: 100% 100%;
+      animation: slider 10s linear infinite;
+    }
+
+    @keyframes slider {
+      0% {
+        background-image: url(https://img.magnific.com/fotos-premium/um-tabuleiro-de-madeira-em-uma-loja-de-musica-com-instrumentos-musicais-e-partituras_839035-568636.jpg);
+      }
+
+      30% {
+        background-image: url(https://hammer.hammeronline.com.br/images/instrumentosdahammer.jpeg);
+      }
+
+      60% {
+        background-image: url(https://agencianovofoco.com.br/wp-content/uploads/2024/11/a-importancia-do-marketing-digital-para-lojas-de-instrumentos-musicais-1.jpeg);
+      }
+
+      80% {
+        background-image: url(https://ogimg.infoglobo.com.br/in/14961029-6c2-47a/FT1086A/2015-779964567-2015010242699.jpg_20150102.jpg);
+      }
+
+      100% {
+        background-image: url(https://www.travel2concert.com.br/wp-content/uploads/2025/03/Drum-Shop-curitiba-brazil-travel2concert-1-1024x611.jpg);
+      }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+
+      .imgGuitarra:hover {
+        transition: 0.5s;
+      }
+
+      .imgLoja {
+        animation: slider 5s linear infinite;
+      }
     }
 
     @media (max-width: 768px) {
@@ -272,6 +374,7 @@
   <header class="wrap">
     <section width="100%">
       <div class="topo">
+        <a href="#conteudoPrincipal">Pular para conteúdo principal</a>
         <h1 class="titulo-principal">Harmonia Instrumentos Musicais</h1>
         <h2 class="subtitulo">Tudo para o seu som desde 1998</h2>
         <div class="menuEcarrinho">
@@ -323,7 +426,7 @@
     </section>
 
     <div class="imagemFadeIn">
-      <div class="imgLoja" alt=""></div>
+      <div class="imgLoja" alt="Carrossel de imagens"></div>
     </div>
 
     <section class="produtosECategorias">
@@ -338,17 +441,25 @@
       <h3>Guitarras Elétricas</h3>
 
 
+      <section id="cardsGuitarra">
         <div class="cartao">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuHJic_3X70ZcJwnLOr33Xo3N9dv7n4FPj6YG_Y8SlrQ&s=10"
+            alt="Imagem de Stratocaster HSS preta" class="imgGuitarra">
           <b>Stratocaster HSS</b>
           <p>R$ 4.290,00</p>
           <button class="botao" onclick="adicionarCarrinho(101)">Adicionar ao carrinho</button>
         </div>
 
         <div class="cartao">
+          <img
+            src="https://images.tcdn.com.br/img/img_prod/1487732/guitarra_gibson_les_paul_standard_premium_plus_amb_1_20260507135946_2a029014f179.jpg"
+            alt="Imagem de Les Paul Standard madeira" class="imgGuitarra">
           <b>Les Paul Standard</b>
           <p>R$ 7.150,00</p>
           <button class="botao" onclick="adicionarCarrinho(102)">Adicionar ao carrinho</button>
         </div>
+      </section>
 
       <h2>Baterias</h2>
 
