@@ -32,8 +32,8 @@
 <h4>Correcao</h4>
 <p>Nessa versao da pagina inicial, algumas tags foram modificadas para tags semanticas: header, main, footer, aside, table, h1, h2, h3...</p>
 
-<img width="1826" height="899" alt="image" src="https://github.com/user-attachments/assets/bfc8f9c7-e8d3-443e-9398-656ccd681bf0" />
-<img width="1839" height="846" alt="image" src="https://github.com/user-attachments/assets/64dd9154-6ea4-48f0-9735-3da52d0eec6b" />
+<img width="1833" height="906" alt="image" src="https://github.com/user-attachments/assets/212229e9-cfaa-4b9e-80ac-da4857c243db" />
+<img width="1826" height="856" alt="image" src="https://github.com/user-attachments/assets/0c593f67-0e7d-4af5-b0d2-d40560c26a10" />
 
 ---
 
